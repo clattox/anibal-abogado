@@ -54,10 +54,10 @@ export default function AbogadoLanding() {
       <div className="bg-green text-white text-xs py-2 px-6 hidden md:flex justify-between items-center">
         <span>Lebu · Provincia de Arauco · Región del Biobío</span>
         <div className="flex gap-6">
-          <a href={`tel:${PHONE.replace(/\s/g,"")}`} className="hover:opacity-80 transition-opacity flex items-center gap-1">
+          <a href={`tel:${PHONE.replace(/\s/g,"")}`} aria-label="Llamar a Aníbal Molina Flores" className="hover:opacity-80 transition-opacity flex items-center gap-1">
             <Phone size={11} /> {PHONE}
           </a>
-          <a href={WA_LINK} target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity flex items-center gap-1">
+          <a href={WA_LINK} target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp" className="hover:opacity-80 transition-opacity flex items-center gap-1">
             <MessageCircle size={11} /> WhatsApp
           </a>
         </div>
@@ -82,6 +82,7 @@ export default function AbogadoLanding() {
               target="_blank"
               rel="noopener noreferrer"
               className="bg-green text-white px-5 py-2 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity"
+              aria-label="Consultar por WhatsApp"
             >
               Consultar ahora
             </a>
@@ -96,7 +97,7 @@ export default function AbogadoLanding() {
             <a href="#servicios" onClick={() => setMenuOpen(false)}>Servicios</a>
             <a href="#cobertura" onClick={() => setMenuOpen(false)}>Cobertura</a>
             <a href="#contacto" onClick={() => setMenuOpen(false)}>Contacto</a>
-            <a href={WA_LINK} target="_blank" rel="noopener noreferrer" className="bg-green text-white px-4 py-2 rounded-xl text-center font-semibold">
+            <a href={WA_LINK} target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp" className="bg-green text-white px-4 py-2 rounded-xl text-center font-semibold">
               Consultar ahora
             </a>
           </div>
@@ -107,7 +108,7 @@ export default function AbogadoLanding() {
       <section
         className="relative min-h-[88vh] flex items-center"
         style={{
-          backgroundImage: "url('/images/hero-bg.jpg')",
+          backgroundImage: "url('/images/hero-bg.webp')",
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -133,6 +134,7 @@ export default function AbogadoLanding() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-green text-white px-8 py-4 rounded-xl font-semibold text-base hover:opacity-90 transition-opacity flex items-center justify-center gap-2"
+                aria-label="Consultar por WhatsApp"
               >
                 <MessageCircle size={18} /> Consultar por WhatsApp
               </a>
@@ -169,15 +171,16 @@ export default function AbogadoLanding() {
               href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-green text-white px-7 py-3 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity"
-            >
-              <MessageCircle size={16} /> Hablar con Aníbal Molina
+                className="inline-flex items-center gap-2 bg-green text-white px-7 py-3 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity"
+                aria-label="Consultar por WhatsApp"
+              >
+                <MessageCircle size={16} /> Hablar con Aníbal Molina
             </a>
           </div>
 
           {/* Foto + cita */}
           <div className="bg-gray-light rounded-2xl overflow-hidden border border-[#E5E7EB]">
-            <img
+            <img loading="lazy"
               src="/images/anibal.webp"
               alt="Aníbal Molina Flores, Abogado"
               className="w-full h-64 object-cover object-top rounded-t-2xl"
@@ -216,6 +219,7 @@ export default function AbogadoLanding() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white rounded-2xl p-7 card-hover border border-[#E5E7EB] group"
+                  aria-label={`Consultar sobre ${a.title}`}
                 >
                   <div className="w-10 h-10 rounded-lg bg-green-light flex items-center justify-center mb-4 group-hover:bg-green transition-colors">
                     <Icon size={20} className="text-green group-hover:text-white transition-colors" />
@@ -269,6 +273,7 @@ export default function AbogadoLanding() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-green text-white px-6 py-3 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity"
+                  aria-label="Consultar por WhatsApp"
                 >
                   <MessageCircle size={15} /> Agendar consulta
                 </a>
@@ -295,12 +300,14 @@ export default function AbogadoLanding() {
               target="_blank"
               rel="noopener noreferrer"
               className="bg-white text-green px-8 py-4 rounded-xl font-bold text-base hover:opacity-90 transition-opacity flex items-center justify-center gap-2"
+              aria-label="Consultar por WhatsApp"
             >
               <MessageCircle size={18} /> Escribir por WhatsApp
             </a>
             <a
               href={`tel:${PHONE.replace(/\s/g,"")}`}
               className="border border-white/40 text-white px-8 py-4 rounded-xl font-medium text-base hover:border-white transition-colors flex items-center justify-center gap-2"
+              aria-label="Llamar a Aníbal Molina Flores"
             >
               <Phone size={18} /> Llamar ahora
             </a>
