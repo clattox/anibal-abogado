@@ -46,6 +46,16 @@ export default function AbogadoLanding() {
         .card-hover { transition: box-shadow 0.2s, transform 0.2s; }
         .card-hover:hover { box-shadow: 0 6px 24px rgba(45,80,22,0.12); transform: translateY(-2px); }
         .hero-overlay { background: linear-gradient(135deg, rgba(28,28,28,0.88) 0%, rgba(45,80,22,0.70) 100%); }
+        .hero-bg {
+          background-image: url('/images/hero-bg-mobile.webp');
+          background-size: cover;
+          background-position: center;
+        }
+        @media (min-width: 768px) {
+          .hero-bg {
+            background-image: url('/images/hero-bg.webp');
+          }
+        }
         nav a { transition: color 0.15s; }
         nav a:hover { color: var(--green); }
       `}</style>
@@ -105,14 +115,7 @@ export default function AbogadoLanding() {
       </nav>
 
       {/* HERO */}
-      <section
-        className="relative min-h-[88vh] flex items-center"
-        style={{
-          backgroundImage: "url('/images/hero-bg.webp')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-        }}
-      >
+      <section className="relative min-h-[88vh] flex items-center hero-bg">
         <div className="hero-overlay absolute inset-0" />
         <div className="relative max-w-6xl mx-auto px-6 py-24 w-full">
           <div className="max-w-2xl">
