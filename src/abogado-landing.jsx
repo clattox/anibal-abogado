@@ -81,7 +81,7 @@ export default function AbogadoLanding() {
               href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-green text-white px-5 py-2 rounded font-semibold text-sm hover:opacity-90 transition-opacity"
+              className="bg-green text-white px-5 py-2 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity"
             >
               Consultar ahora
             </a>
@@ -96,7 +96,7 @@ export default function AbogadoLanding() {
             <a href="#servicios" onClick={() => setMenuOpen(false)}>Servicios</a>
             <a href="#cobertura" onClick={() => setMenuOpen(false)}>Cobertura</a>
             <a href="#contacto" onClick={() => setMenuOpen(false)}>Contacto</a>
-            <a href={WA_LINK} target="_blank" rel="noopener noreferrer" className="bg-green text-white px-4 py-2 rounded text-center font-semibold">
+            <a href={WA_LINK} target="_blank" rel="noopener noreferrer" className="bg-green text-white px-4 py-2 rounded-xl text-center font-semibold">
               Consultar ahora
             </a>
           </div>
@@ -132,13 +132,13 @@ export default function AbogadoLanding() {
                 href={WA_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-green text-white px-8 py-4 rounded font-semibold text-base hover:opacity-90 transition-opacity flex items-center justify-center gap-2"
+                className="bg-green text-white px-8 py-4 rounded-xl font-semibold text-base hover:opacity-90 transition-opacity flex items-center justify-center gap-2"
               >
                 <MessageCircle size={18} /> Consultar por WhatsApp
               </a>
               <a
                 href="#servicios"
-                className="border border-white/40 text-white px-8 py-4 rounded font-medium text-base hover:border-white transition-colors flex items-center justify-center gap-2"
+                className="border border-white/40 text-white px-8 py-4 rounded-xl font-medium text-base hover:border-white transition-colors flex items-center justify-center gap-2"
               >
                 Ver servicios <ChevronRight size={16} />
               </a>
@@ -169,18 +169,18 @@ export default function AbogadoLanding() {
               href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-green text-white px-7 py-3 rounded font-semibold text-sm hover:opacity-90 transition-opacity"
+              className="inline-flex items-center gap-2 bg-green text-white px-7 py-3 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity"
             >
               <MessageCircle size={16} /> Hablar con Aníbal Molina
             </a>
           </div>
 
           {/* Foto + cita */}
-          <div className="bg-gray-light rounded-lg overflow-hidden border border-[#E5E7EB]">
+          <div className="bg-gray-light rounded-2xl overflow-hidden border border-[#E5E7EB]">
             <img
               src="/images/anibal.webp"
               alt="Aníbal Molina Flores, Abogado"
-              className="w-full h-64 object-cover object-top"
+              className="w-full h-64 object-cover object-top rounded-t-2xl"
             />
             <div className="p-8">
               <p className="font-playfair text-xl italic text-[#1C1C1C] leading-relaxed mb-5">
@@ -215,7 +215,7 @@ export default function AbogadoLanding() {
                   href={WA_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-white rounded-lg p-7 card-hover border border-[#E5E7EB] group"
+                  className="bg-white rounded-2xl p-7 card-hover border border-[#E5E7EB] group"
                 >
                   <div className="w-10 h-10 rounded-lg bg-green-light flex items-center justify-center mb-4 group-hover:bg-green transition-colors">
                     <Icon size={20} className="text-green group-hover:text-white transition-colors" />
@@ -253,7 +253,7 @@ export default function AbogadoLanding() {
               ))}
             </div>
           </div>
-          <div className="bg-gray-light rounded-lg border border-[#E5E7EB]">
+          <div className="bg-gray-light rounded-2xl border border-[#E5E7EB]">
             <div className="p-8">
               <p className="font-playfair text-xl font-bold text-[#1C1C1C] mb-1">Oficina en Lebu</p>
               <p className="text-xs text-gray uppercase tracking-widest mb-6">Provincia de Arauco · Región del Biobío</p>
@@ -268,7 +268,7 @@ export default function AbogadoLanding() {
                   href={WA_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-green text-white px-6 py-3 rounded font-semibold text-sm hover:opacity-90 transition-opacity"
+                  className="inline-flex items-center gap-2 bg-green text-white px-6 py-3 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity"
                 >
                   <MessageCircle size={15} /> Agendar consulta
                 </a>
@@ -294,13 +294,13 @@ export default function AbogadoLanding() {
               href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white text-green px-8 py-4 rounded font-bold text-base hover:opacity-90 transition-opacity flex items-center justify-center gap-2"
+              className="bg-white text-green px-8 py-4 rounded-xl font-bold text-base hover:opacity-90 transition-opacity flex items-center justify-center gap-2"
             >
               <MessageCircle size={18} /> Escribir por WhatsApp
             </a>
             <a
               href={`tel:${PHONE.replace(/\s/g,"")}`}
-              className="border border-white/40 text-white px-8 py-4 rounded font-medium text-base hover:border-white transition-colors flex items-center justify-center gap-2"
+              className="border border-white/40 text-white px-8 py-4 rounded-xl font-medium text-base hover:border-white transition-colors flex items-center justify-center gap-2"
             >
               <Phone size={18} /> Llamar ahora
             </a>
